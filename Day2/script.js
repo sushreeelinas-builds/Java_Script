@@ -44,3 +44,40 @@
 // };
 
 // console.log(student.address?.phone);
+
+
+//ex.  Spread operators
+// let a= [1,2,3,4]
+// let b= [5,6,7,8]
+// let c=[...a , ...b]
+// console.log(c)
+
+// 1.  let student = {
+//     name: "Elina",
+//     age: 20,
+//     city: "Bhubaneswar",
+//     course: "MCA"
+// };
+// let { name, ...details } = student;
+// console.log(name);
+// console.log(details);
+
+
+// 2.  let student = {
+//     name: "Elina",
+//     age: 20
+// };
+// let newStudent = {
+//     ...student,
+//     city: "Bhubaneswar",
+//     course: "MCA"
+// };
+// console.log(newStudent);
+
+function a(...b){
+    console.log(b)
+}
+a(1,2,3,4,5)
+  
+
+
