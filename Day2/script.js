@@ -74,10 +74,61 @@
 // };
 // console.log(newStudent);
 
-function a(...b){
-    console.log(b)
-}
-a(1,2,3,4,5)
+// function a(c,v,...b){
+//     console.log(b)
+//     console.log(c)
+// }
+// a(1,2,3,4,5)
+
+
+//1.  let a = 10;
+// let b = 5;
+// console.log(a + b);
+// console.log(a - b);
+// console.log(a * b);
+// console.log(a / b);
+
+//2.  let a = 17;
+// let b = 5;
+// console.log(a % b);
+
+
+// 3. let x = 2;
+// console.log(x ** 3);
+
+
+//4.  let a = 10;
+// console.log(a++);
+// console.log(a);
+
+
+//5.  let a = 10;
+// console.log(++a);
+
+
+// 6. let a = 10;
+// a += 5;
+// console.log(a);
+
+
+// 7. let x = 20;
+// x -= 8;
+// console.log(x);
+
+
+// 8.  let a = 5;
+// a *= 4;
+// console.log(a);
+
+
+// 9.  let x = 30;
+// x /= 5;
+// console.log(x);
+
+
+
+
+
   
 
 
