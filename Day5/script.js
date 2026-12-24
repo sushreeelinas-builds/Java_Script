@@ -175,10 +175,25 @@
 // An Anonymous Function is a function that does not have a name.
 // In simple words, a function without a name is called an anonymous function.
 
-setTimeout(()=>{
-    console.log("hii")
-},5000);
+// setTimeout(()=>{
+//     console.log("hii")
+// },5000);
 
+
+const greet=(name,mul,add)=>{
+    let e=2
+    let f=3
+    console.log("hii",name)
+    mul(2,4)
+    add(e,f)
+}
+const greet2=(a,b)=>{
+    console.log("multiplication" ,a*b)
+}
+const greet3=(c,d)=>{
+    console.log("addition" ,c+d)
+}
+greet("elina",greet2,greet3)
 
 
 
